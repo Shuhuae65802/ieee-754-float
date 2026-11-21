@@ -1,0 +1,17 @@
+{
+  "name": "ieee-754-float",
+  "version": "0.1.0",
+  "description": "Converts IEEE 754 binary data to and from single and double precision floats.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
