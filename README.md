@@ -41,3 +41,10 @@ represent all 64-bit integers exactly, so accepting a `number` would silently
 lose bits for large patterns. `serializeFloat64` likewise returns a `BigInt`.
 For 32-bit values, ordinary numbers are exact, so `parseFloat32` and
 `serializeFloat32` use `number`.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
